@@ -92,4 +92,6 @@ hljs.initHighlightingOnLoad();
 </script>
 ```
 
+CDN: cdn.bootcss.com/highlight.js/9.12.0
+
 
