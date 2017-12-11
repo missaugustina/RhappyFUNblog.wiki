@@ -34,7 +34,9 @@ Template + Web Assets = Look + Feel of site
 
 HTML Templates
 * _default/ - default templates
-  * single.html
+  * single.html - single pages
+    * corresponds to a Markdown document under content/
+    * contains both the (YAML) metadata and content
   * list.html
   * terms.html
 
