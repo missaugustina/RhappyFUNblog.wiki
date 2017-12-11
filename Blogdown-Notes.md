@@ -82,12 +82,14 @@ Add to head_custom.html:
 
 Add to foot_custom.html:
 
-`<script src="//YOUR-CDN-LINK/highlight.min.js"></script>
+```
+<script src="//YOUR-CDN-LINK/highlight.min.js"></script>
 <script src="//YOUR-CDN-LINK/languages/r.min.js"></script>
 
 <script>
 hljs.configure({languages: []});
 hljs.initHighlightingOnLoad();
-</script>`
+</script>
+```
 
 
