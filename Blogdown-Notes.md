@@ -94,4 +94,13 @@ hljs.initHighlightingOnLoad();
 
 CDN: cdn.bootcss.com/highlight.js/9.12.0
 
+### RMD TOC
+
+Per Rmd file, add this to the params 
+
+```
+output:
+  blogdown::html_page:
+    toc: true
+```
 
